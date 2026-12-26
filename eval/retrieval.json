@@ -1,0 +1,290 @@
+[
+  {
+    "id": "about-1",
+    "category": "direct",
+    "query": "What is the full name of EKCTC and which trust manages it?",
+    "expectedSources": ["about-ekctc.md"]
+  },
+  {
+    "id": "about-2",
+    "category": "typo",
+    "query": "whre is eranad knowldge city locatd",
+    "expectedSources": ["about-ekctc.md", "contact-and-location.md"]
+  },
+  {
+    "id": "about-3",
+    "category": "casual",
+    "query": "who runs this college?",
+    "expectedSources": ["about-ekctc.md"]
+  },
+  {
+    "id": "contact-1",
+    "category": "direct",
+    "query": "What is the official email address for EKCTC?",
+    "expectedSources": ["contact-and-location.md"]
+  },
+  {
+    "id": "contact-2",
+    "category": "typo",
+    "query": "collge phne numbr and adress",
+    "expectedSources": ["contact-and-location.md"]
+  },
+  {
+    "id": "contact-3",
+    "category": "casual",
+    "query": "where can I find their Instagram and LinkedIn links?",
+    "expectedSources": ["contact-and-location.md"]
+  },
+  {
+    "id": "contact-4",
+    "category": "abbreviation",
+    "query": "EKCTC web URL and pin code",
+    "expectedSources": ["contact-and-location.md", "about-ekctc.md"]
+  },
+  {
+    "id": "ktu-1",
+    "category": "abbreviation",
+    "query": "is EKC affiliated to KTU?",
+    "expectedSources": ["ktu-overview.md", "about-ekctc.md"]
+  },
+  {
+    "id": "courses-1",
+    "category": "direct",
+    "query": "Which B.Tech programmes are offered at EKCTC?",
+    "expectedSources": ["courses-and-departments.md", "seat-structure-and-intake.md"]
+  },
+  {
+    "id": "courses-2",
+    "category": "abbreviation",
+    "query": "when was the CSE department started?",
+    "expectedSources": ["courses-and-departments.md"]
+  },
+  {
+    "id": "courses-3",
+    "category": "abbreviation",
+    "query": "ECE est year and intake",
+    "expectedSources": ["courses-and-departments.md", "seat-structure-and-intake.md"]
+  },
+  {
+    "id": "courses-4",
+    "category": "abbreviation",
+    "query": "do you have BCA?",
+    "expectedSources": ["courses-and-departments.md"]
+  },
+  {
+    "id": "courses-5",
+    "category": "casual",
+    "query": "when did safety and fire engineering start?",
+    "expectedSources": ["courses-and-departments.md"]
+  },
+  {
+    "id": "courses-6",
+    "category": "abbreviation",
+    "query": "AI&DS department established year",
+    "expectedSources": ["courses-and-departments.md"]
+  },
+  {
+    "id": "courses-7",
+    "category": "typo",
+    "query": "scince and humanties bridge cources",
+    "expectedSources": ["courses-and-departments.md"]
+  },
+  {
+    "id": "seats-1",
+    "category": "direct",
+    "query": "What is the total B.Tech seat intake in the 2026 KEAM prospectus?",
+    "expectedSources": ["seat-structure-and-intake.md"]
+  },
+  {
+    "id": "seats-2",
+    "category": "abbreviation",
+    "query": "CSBS seats in KEAM 2026",
+    "expectedSources": ["seat-structure-and-intake.md"]
+  },
+  {
+    "id": "seats-3",
+    "category": "typo",
+    "query": "cybr securty btech intke",
+    "expectedSources": ["seat-structure-and-intake.md"]
+  },
+  {
+    "id": "seats-4",
+    "category": "casual",
+    "query": "how many seats for mechanical engineering?",
+    "expectedSources": ["seat-structure-and-intake.md"]
+  },
+  {
+    "id": "seats-5",
+    "category": "abbreviation",
+    "query": "S&F B.Tech seats",
+    "expectedSources": ["seat-structure-and-intake.md"]
+  },
+  {
+    "id": "elig-1",
+    "category": "abbreviation",
+    "query": "who governs govt quota merit allotment for B.Tech?",
+    "expectedSources": ["eligibility-and-admissions.md"]
+  },
+  {
+    "id": "elig-2",
+    "category": "typo",
+    "query": "keam govrnment quta admision route",
+    "expectedSources": ["eligibility-and-admissions.md"]
+  },
+  {
+    "id": "scholar-1",
+    "category": "direct",
+    "query": "What kinds of scholarships does the official admission page advertise?",
+    "expectedSources": ["scholarships-and-financial-aid.md"]
+  },
+  {
+    "id": "scholar-2",
+    "category": "typo",
+    "query": "need basd and merit scholrships",
+    "expectedSources": ["scholarships-and-financial-aid.md"]
+  },
+  {
+    "id": "exams-1",
+    "category": "direct",
+    "query": "Where is the Exam Cell page and Academic Calendar quick link?",
+    "expectedSources": ["exams-and-assessment.md", "discipline-and-policies.md"]
+  },
+  {
+    "id": "results-1",
+    "category": "abbreviation",
+    "query": "what ERP portal does EKCTC link to?",
+    "expectedSources": ["results-and-portals.md"]
+  },
+  {
+    "id": "results-2",
+    "category": "casual",
+    "query": "can this chatbot show my marks and attendance dues?",
+    "expectedSources": ["results-and-portals.md"]
+  },
+  {
+    "id": "results-3",
+    "category": "direct",
+    "query": "Is EKC Connect linked from the college website?",
+    "expectedSources": ["results-and-portals.md"]
+  },
+  {
+    "id": "fac-1",
+    "category": "direct",
+    "query": "What are the names of the campus blocks at EKCTC?",
+    "expectedSources": ["campus-facilities.md"]
+  },
+  {
+    "id": "fac-2",
+    "category": "casual",
+    "query": "how big is the auditorium and how many seminar halls are there?",
+    "expectedSources": ["campus-facilities.md"]
+  },
+  {
+    "id": "fac-3",
+    "category": "typo",
+    "query": "cofee shop canten wifi radio staton",
+    "expectedSources": ["campus-facilities.md"]
+  },
+  {
+    "id": "fac-4",
+    "category": "casual",
+    "query": "do they have smart classrooms and playgrounds?",
+    "expectedSources": ["campus-facilities.md"]
+  },
+  {
+    "id": "lib-1",
+    "category": "typo",
+    "query": "is there a digtal libary with ebooks or ejournals?",
+    "expectedSources": ["library.md"]
+  },
+  {
+    "id": "lib-2",
+    "category": "casual",
+    "query": "what periodicals and journals are in the central library?",
+    "expectedSources": ["library.md"]
+  },
+  {
+    "id": "hostel-1",
+    "category": "typo",
+    "query": "seprate hostl for boys and grls?",
+    "expectedSources": ["hostel.md", "campus-facilities.md"]
+  },
+  {
+    "id": "trans-1",
+    "category": "casual",
+    "query": "does the campus list transportation facility on the site?",
+    "expectedSources": ["transport.md", "campus-facilities.md"]
+  },
+  {
+    "id": "place-1",
+    "category": "typo",
+    "query": "which companys recruit from placment cell?",
+    "expectedSources": ["placements.md"]
+  },
+  {
+    "id": "place-2",
+    "category": "abbreviation",
+    "query": "TCS Infosys Wipro IBM placements",
+    "expectedSources": ["placements.md"]
+  },
+  {
+    "id": "train-1",
+    "category": "abbreviation",
+    "query": "do they offer GD and GATE CAT MAT guidance?",
+    "expectedSources": ["training-programs.md"]
+  },
+  {
+    "id": "train-2",
+    "category": "casual",
+    "query": "what soft skills and aptitude training does the placement unit describe?",
+    "expectedSources": ["training-programs.md"]
+  },
+  {
+    "id": "intern-1",
+    "category": "casual",
+    "query": "which departments mention internships and industrial visits?",
+    "expectedSources": ["internships.md", "courses-and-departments.md"]
+  },
+  {
+    "id": "res-1",
+    "category": "abbreviation",
+    "query": "CSE cybersecurity VR Android workshops and research",
+    "expectedSources": ["research-and-innovation.md"]
+  },
+  {
+    "id": "events-1",
+    "category": "direct",
+    "query": "What 2026 events appear on the official EKCTC event feed?",
+    "expectedSources": ["campus-life-and-events.md"]
+  },
+  {
+    "id": "events-2",
+    "category": "casual",
+    "query": "tell me about ATHLON 26 and Onam celebration 2026",
+    "expectedSources": ["campus-life-and-events.md"]
+  },
+  {
+    "id": "rag-1",
+    "category": "abbreviation",
+    "query": "UGC anti-ragging policy and DLSA awareness session",
+    "expectedSources": ["anti-ragging-and-grievance.md"]
+  },
+  {
+    "id": "rag-2",
+    "category": "typo",
+    "query": "onlne grevance form file uplaod size limit",
+    "expectedSources": ["anti-ragging-and-grievance.md"]
+  },
+  {
+    "id": "disc-1",
+    "category": "direct",
+    "query": "Where can I find Mandatory Disclosure and AICTE approval letters links?",
+    "expectedSources": ["discipline-and-policies.md"]
+  },
+  {
+    "id": "disc-2",
+    "category": "abbreviation",
+    "query": "Green Campus Policy and NIRF quick links",
+    "expectedSources": ["discipline-and-policies.md"]
+  }
+]

@@ -29,3 +29,10 @@ backend/logs.db
 training/artifacts/
 confusion_matrix.csv
 .ipynb_checkpoints/
+
+.env.local
+knowledge/raw/
+node_modules/
+.next/
+playwright-report/
+test-results/
