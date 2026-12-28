@@ -343,9 +343,11 @@ test("send, sources, regenerate, feedback, suggestions, reload persistence, and 
     document.documentElement.classList.contains("dark")
   );
   await toggle.click();
-  expect(
-    await page.evaluate(() => document.documentElement.classList.contains("dark"))
-  ).toBe(!initialDark);
+  await expect
+    .poll(() =>
+      page.evaluate(() => document.documentElement.classList.contains("dark"))
+    )
+    .toBe(!initialDark);
 
   // Voice input (en-IN) populates the input when SpeechRecognition fires a result.
   await page.evaluate(() => {

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { MagneticButtons } from "@/components/chat/magnetic-buttons";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -36,7 +37,10 @@ export default function RootLayout({
         <meta name="color-scheme" content="light dark" />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <MagneticButtons />
+        {children}
+      </body>
     </html>
   );
 }

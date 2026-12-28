@@ -159,10 +159,37 @@
   animation-delay: 0.3s;
 }
 
+/* Organic ink-spread theme toggle via View Transitions API */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .typing-dot {
     animation: none;
     opacity: 0.85;
+  }
+
+  button {
+    translate: none !important;
+    scale: none !important;
+    transition-property: color, background-color, border-color, opacity, box-shadow !important;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 }
 
